@@ -553,6 +553,21 @@ editor:
       commented: commented
       dismissed: review dismissed
       pending: pending
+  strings:
+    title: Site text
+    intro: The words the site itself uses (buttons, headings, page introductions), kept in messages/en.yml. Find a string by its key or its words, change it, and send it for review.
+    admins_only: Site text is for admins.
+    default_title: Edit site text
+    search: Search keys and text
+    group: Group
+    all_groups: All groups
+    pick: Search, or pick a group, to see its strings.
+    undo: Undo
+    help: "Keep words in braces, like {'{'}name{'}'}, as they are: the site fills them in. A vertical bar ({'|'}) separates the singular and plural forms."
+    n_changed: "{n} string changed | {n} strings changed"
+    rebased: Site text changed since you opened it. Your changes were applied to the newer file; check them and send again.
+    overlap_title: These strings were also changed by someone else. Yours are kept.
+    theirs: "theirs was: {value}"
   collections:
     actions: Actions
     armor: Armor
