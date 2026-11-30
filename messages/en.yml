@@ -490,6 +490,12 @@ editor:
     form: Form
     yaml: Fields (YAML)
     text: Text
+    sheet: Sheet preview
+    page: Page preview
+  preview:
+    note: How the record's page will look. A few details can differ on the site.
+    parse_failed: The text couldn't be read; the preview shows the last version that could.
+    no_text: This record has no text.
   draft:
     title: You have unsubmitted changes
     text: This browser kept the changes you made to this record last time.
