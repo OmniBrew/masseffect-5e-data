@@ -559,6 +559,45 @@ editor:
       commented: commented
       dismissed: review dismissed
       pending: pending
+  fields:
+    title: Title
+    klass: Class
+    level: Level
+    subclass: Subclass
+    subclass_help: Only for a subclass's features.
+    species: Species
+    edge_type: Family
+    edge_type_help: The group of choices it belongs to (maneuvers, primers, subgrounds…).
+    starting_credits: Starting credits
+    author: Author
+    ability: Ability
+    is_new: Marked new
+    action_type: Action type
+    action_types:
+      action: Action
+      bonus_action: Bonus action
+      reaction: Reaction
+    tool_type: Tool type
+    tool_type_help: Leave it empty for other tools.
+    tool_types:
+      artisan: Artisan's tools
+      starship: Starship system
+    takes_value: Takes a value
+    takes_value_help: Weapons then give it a number, like Heat 9.
+    system: System
+    cost_text: Cost
+    description: Description
+    date: Date
+    attribution: Credit
+    path: Image address
+    source: Source
+  effects:
+    yaml_effect: Effect without a form (YAML)
+    copy: Copy from a record
+    copy_search: Search records by name
+    copy_help: Type at least two letters of a record's name.
+    n_effects: "{n} effect | {n} effects"
+    copy_this: Copy
   new:
     title: New record
     intro: Pick the type and a name. You can start from a copy of a similar record; nothing is saved until you send it for review.
