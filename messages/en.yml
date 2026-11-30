@@ -553,6 +553,38 @@ editor:
       commented: commented
       dismissed: review dismissed
       pending: pending
+  new:
+    title: New record
+    intro: Pick the type and a name. You can start from a copy of a similar record; nothing is saved until you send it for review.
+    type: Type
+    pick_type: Pick a type
+    name: Name
+    from: Start from
+    from_help: Copies every field and the text of the record you pick.
+    blank: Start blank
+    id_help: Made from the name. Other records and saved characters refer to a record by this; it can't change later.
+    bad_id: Letters, digits, - and _ only.
+    id_taken: Another record of this type already uses this.
+    create: Create
+    badge: New record
+    default_title: Add {name}
+    exists: Someone added a record with this id meanwhile. It's open for editing instead.
+  nav:
+    chapter: Chapter
+    position: Position
+    help: New pages need a place in the table of contents, or the site never links to them.
+    first: At the start
+    after: After {name}
+    changed: The table of contents changed since you opened it. Check the position and send again.
+  delete:
+    button: Delete this record
+    title: Delete {name}
+    blocked: "Other records point at this one. Change them first:"
+    text: Characters and bookmarks that use this record lose it. A reviewer still has to merge the deletion.
+    reason: Why it should go
+    send: Send the deletion for review
+    default_title: Delete {name}
+    changed: This record changed since you opened it. Check it again before deleting.
   strings:
     title: Site text
     intro: The words the site itself uses (buttons, headings, page introductions), kept in messages/en.yml. Find a string by its key or its words, change it, and send it for review.
