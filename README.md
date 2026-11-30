@@ -6,8 +6,8 @@ request.
 
 > **The live site doesn't read this repo yet.** n7.world still uses the old data at
 > [queryluke/masseffect-5e-data](https://github.com/queryluke/masseffect-5e-data) (data.n7.world),
-> which is frozen. Edits made here appear on the new site, which is being built in
-> [OmniBrew/omnibrew](https://github.com/OmniBrew/omnibrew).
+> which is frozen. Edits made here appear on the new site, [beta.n7.world](https://beta.n7.world),
+> which is being built in [OmniBrew/omnibrew](https://github.com/OmniBrew/omnibrew).
 
 - [How to edit](#how-to-edit)
 - [The file format](#the-file-format)
@@ -17,7 +17,29 @@ request.
 
 ## How to edit
 
-**In the browser (no setup):** open the file on GitHub, click the pencil icon, make the change,
+**On the site (editors):** sign in on [beta.n7.world](https://beta.n7.world) and open
+**Content editor** in your account menu. It only shows for accounts in the site's editors group:
+ask Luke on Discord to be added, then sign out and back in.
+
+1. Search for a record by name, or browse by type. **New record** starts one (from scratch or as a
+   copy of a similar record).
+2. Change it in the form, in **Fields (YAML)** for fields without a form, and in **Text** for the
+   description. Problems show as you type; **Sheet preview** and **Page preview** show what it does
+   and how its page will look.
+3. Say what changed and why, then **Open pull request** (or **Save as draft** to finish later).
+   The editor opens the pull request for you, named after your display name (set one on your
+   profile first). You don't need a GitHub account; add your GitHub username if you have one, and
+   GitHub tells you about comments.
+4. Follow it in **My edits**: the check's result, reviewers' comments (reply there), and **Edit again**
+   to add more changes to the same pull request.
+
+Unsent changes stay in your browser. If someone changed the record meanwhile, the editor applies
+your changes to the newer version and asks only about fields you both changed. A record that other
+records point at can't be deleted until they're changed. Ids can't be renamed (characters and
+bookmarks use them). New images still go through GitHub (**Add file → Upload files** in `images/`);
+the site text in `messages/en.yml` is edited on the site by admins (**Site text**).
+
+**In the browser on GitHub:** open the file on GitHub, click the pencil icon, make the change,
 then choose **Create a new branch … and start a pull request**. The checks run on their own; see
 [Pull requests](#pull-requests).
 
@@ -680,12 +702,13 @@ for a full report; `--fail-on none` lists everything without failing.
 
 ## Pull requests
 
-1. Make your change on a branch (the GitHub editor creates one for you).
+1. Make your change on a branch (the content editor and the GitHub editor both create one for you).
 2. Open a pull request against `master` and say what changed and why.
 3. Wait for the **Validate content** check to pass. Fix anything it reports by pushing more commits
-   to the same branch.
-4. Another editor reviews it. Rules changes (not typos) should be discussed on Discord first.
-5. A maintainer merges it.
+   to the same branch (in the content editor: **Edit again** from My edits).
+4. Another editor reviews it on GitHub. Rules changes (not typos) should be discussed on Discord first.
+5. A maintainer merges it. `master` only takes pull requests with a passing check. The beta site
+   rebuilds 15 minutes after the last merge, so several merges in a row make one rebuild.
 
 Content is English only for now; translations will come later as separate files that follow the
 English ones.

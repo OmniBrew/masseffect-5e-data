@@ -59,10 +59,23 @@ jobs:
         run: pnpm validate:me5e --content ../content --fail-on error
         working-directory: omnibrew
 
-      # Rebuild beta.n7.world (Amplify app me5e-beta) once a push to master validates.
-      # The secret holds the app's incoming webhook URL.
+  # Rebuild beta.n7.world (Amplify app me5e-beta) once a push to master validates, 15 minutes
+  # after the last such push (plan/33 decision 14): a burst of merges makes one build (about
+  # 5 minutes, $0.05 of Amplify build time) instead of one each. A newer push cancels the
+  # waiting job; Actions minutes are free for public repos. The secret holds the app's
+  # incoming webhook URL.
+  rebuild-beta:
+    needs: validate
+    if: github.event_name == 'push' && github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    concurrency:
+      group: beta-rebuild
+      cancel-in-progress: true
+    steps:
+      - name: Wait for more merges
+        run: sleep 900
+
       - name: Rebuild the beta site
-        if: github.event_name == 'push' && github.ref == 'refs/heads/master'
         env:
           WEBHOOK: ${{ secrets.AMPLIFY_BETA_WEBHOOK }}
         run: |
