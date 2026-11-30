@@ -450,6 +450,142 @@ dice_formulas:
   base: "{dice}"
 digit_separator: ","
 duration_title: Duration
+editor:
+  title: Content editor
+  headline: Mods
+  edit_title: Edit content
+  intro: Find a record, change it, and send it for review. Every change becomes a pull request on the content repository; a reviewer merges it, and the beta site updates soon after.
+  not_allowed_title: Not available
+  not_allowed_text: The content editor is for the site's editors. Ask on Discord if you should have access.
+  load_failed: The editor couldn't load.
+  search_placeholder: Search records by name
+  results: Results
+  n_records: "{n} record | {n} records"
+  no_results: Nothing matches.
+  all_collections: All types
+  collections_title: Browse by type
+  my_edits: My edits
+  not_found: This record doesn't exist.
+  unreadable: This file can't be edited until its YAML is fixed
+  unterminated: The front matter is never closed with ---.
+  on_pr: Adding to pull request {n}
+  changed: Changed, not submitted yet
+  unchanged: No changes
+  n_errors: "{n} problem to fix | {n} problems to fix"
+  open_edit: "{name} is already editing this record in pull request {n}."
+  open_edit_mine: You're already editing this record in pull request {n}.
+  someone: Another editor
+  view_pr: View on GitHub
+  add_to_it: Add to it instead
+  no_name: Set a display name first
+  no_name_text: Pull requests name you by your display name. Add one on your profile, then come back.
+  problems: Problems
+  record: Record
+  advanced: Advanced
+  file_path: File
+  record_id: Id
+  yaml_help: Every field of the record, as the file holds it. Change fields with no form here, or copy a field from a similar record.
+  yaml_error: "YAML mistake: {message}"
+  tabs:
+    form: Form
+    yaml: Fields (YAML)
+    text: Text
+  draft:
+    title: You have unsubmitted changes
+    text: This browser kept the changes you made to this record last time.
+    restore: Restore them
+    discard: Discard
+  submit:
+    title: Send for review
+    title_pr: Add to pull request {n}
+    default_title: Edit {name}
+    pr_title: Title
+    summary: What changed and why
+    summary_help: Reviewers read this first. Rules changes (not typos) should be discussed on Discord too.
+    github: Your GitHub username (optional)
+    github_help: GitHub then tells you about comments on your pull request.
+    ready: Ready for review
+    open: Open pull request
+    open_draft: Save as draft
+    add: Add to pull request {n}
+    opened: Pull request {n} opened
+    added: Pull request {n} updated
+    done: Sent as pull request {n}. Further changes here add to it.
+    failed: Couldn't send the change
+    nothing: Change something to send it.
+    fix_first: Fix the problems above to send it.
+    help: A reviewer merges it on GitHub; the beta site updates after the merge.
+  conflict:
+    title: This record changed since you opened it
+    text: Someone changed the same fields. Pick which version of each one to keep; your other changes are kept.
+    mine: Mine
+    theirs: The newer version
+    none: (not set)
+    apply: Use these
+    merged: The record changed since you opened it. Your changes were applied to the newer version; check it and send again.
+    gone: This record was deleted or moved since you opened it.
+  edits:
+    intro: Your pull requests, newest first. Reviewers comment and merge on GitHub; you can reply here.
+    empty: You haven't sent any changes yet.
+    refresh: Refresh
+    updated: Updated {when}
+    edit_again: Edit {name} again
+    conversation: Comments
+    via_editor: From the editor
+    reply: Reply
+    reply_placeholder: Reply to the reviewers
+    replied: Reply posted
+    check_failed_help: The automatic check found problems.
+    check_details: See what failed
+    state:
+      open: Open
+      draft: Draft
+      merged: Merged
+      closed: Closed
+    check:
+      none: Not checked yet
+      running: Checking
+      passed: Check passed
+      failed: Check failed
+    review:
+      approved: approved
+      changes_requested: asked for changes
+      commented: commented
+      dismissed: review dismissed
+      pending: pending
+  collections:
+    actions: Actions
+    armor: Armor
+    attributions: Image credits
+    backgrounds: Backgrounds
+    bestiary: Bestiary
+    changelog: Changelog
+    character-progression: Character progression
+    class-features: Class features
+    classes: Classes
+    conditions: Conditions
+    edges: Edges
+    feats: Feats
+    gear: Gear
+    guide: Guide pages
+    loot-rewards: Loot rewards
+    loot-tables: Loot tables
+    manual: Manual pages
+    mods: Mods
+    npc-stats: NPC statistics
+    npc-traits: NPC traits
+    powers: Powers
+    set-bonuses: Set bonuses
+    ship-upgrades: Ship upgrades
+    skills: Skills
+    species: Species
+    subclasses: Subclasses
+    subspecies: Subspecies
+    tool-profs: Tool proficiencies
+    traits: Traits
+    vehicles: Vehicles
+    weapon-properties: Weapon properties
+    weapons: Weapons
 equipment_title: Equipment | Equipment
 expanded_class_options_title: Expanded Class Options
 faction_title: Faction
